@@ -1,5 +1,7 @@
 # Monday Ruby
 
+_**Important: Moving docs from Gitbook to wikis. Please refer to https://monday-ruby.gitbook.io/docs/ in the meantime.**_
+
 This library provides convenient access to monday.com's API from the application written in Ruby.
 
 The library provides:
