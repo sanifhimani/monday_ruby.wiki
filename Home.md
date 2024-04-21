@@ -1,1 +1,3 @@
-This library provides a convenient way to interact with monday.com's API using native Ruby.
+Moving docs from gitbook to wikis.
+
+Please refer to https://monday-ruby.gitbook.io/docs/ in the meantime.
