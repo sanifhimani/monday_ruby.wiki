@@ -14,7 +14,7 @@ Monday.configure do |config|
 end
 ```
 
-## Specific Client
+## Configuring a Client
 
 To configure it for a client, you can do the following:
 
@@ -36,3 +36,11 @@ Monday.configure do |config|
   config.version = "2023-10"
 end
 ```
+
+## Next Steps
+
+Now that your client is configured:
+
+- Explore the [Client Documentation](Client) for detailed guidance on using the client to interact with the API.
+- Visit [Error Handling](Error-Handling) to learn how to effectively manage and troubleshoot API responses.
+- Refer to the specific resource pages linked in the sidebar for comprehensive API interactions.
