@@ -32,6 +32,5 @@ Now that you’ve made your first API call consider further customizing your set
 
 - Review the [Configuration](Configuration) options to tailor the library to your needs.
 - Explore the [Client Documentation](Client) for advanced usage.
-- Learn about [Error Handling](Error-Handling) to manage exceptions effectively.
 
 Refer to the links in the sidebar for detailed guidance on specific API resources like boards and items.
