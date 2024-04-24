@@ -42,5 +42,4 @@ end
 Now that your client is configured:
 
 - Explore the [Client Documentation](Client) for detailed guidance on using the client to interact with the API.
-- Visit [Error Handling](Error-Handling) to learn how to effectively manage and troubleshoot API responses.
-- Refer to the specific resource pages linked in the sidebar for comprehensive API interactions.
+- Refer to the specific resource pages in the sidebar for comprehensive API interactions.
