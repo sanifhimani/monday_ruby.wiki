@@ -32,5 +32,4 @@ Now that you’ve made your first API call consider further customizing your set
 
 - Review the [Configuration](Configuration) options to tailor the library to your needs.
 - Explore the [Client Documentation](Client) for advanced usage.
-
-Refer to the links in the sidebar for detailed guidance on specific API resources like boards and items.
+- Refer to the links in the sidebar for detailed guidance on specific API resources like boards and items.
