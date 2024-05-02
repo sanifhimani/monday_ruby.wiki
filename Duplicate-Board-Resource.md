@@ -84,4 +84,4 @@ puts response.success?
 puts response.body
 ```
 
-You can find the list of all the available fields for boards API [here](https://developer.monday.com/api-reference/docs/board-view-queries#fields).
+You can find the list of all the available fields for boards API [here](https://developer.monday.com/api-reference/reference/boards#fields).
