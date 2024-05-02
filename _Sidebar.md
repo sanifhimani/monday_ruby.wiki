@@ -9,3 +9,5 @@
   - [Account](Account-Resource)
   - [Activity Logs](Activity-Logs-Resource)
   - [Board Views](Board-Views-Resource)
+  **Boards**
+  - [Boards](Boards-Resource)
