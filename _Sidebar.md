@@ -35,3 +35,10 @@
 - [Change Simple Column Value](Change-Simple-Column-Value-Resource)
 - [Change Multiple Column Value](Change-Multiple-Column-Value-Resource)
 - [Delete Column](Delete-Column-Resource)
+
+#### **Items**
+- [Items](Items-Resource)
+- [Create Item](Create-Item-Resource)
+- [Duplicate Item](Duplicate-Item-Resource)
+- [Archive Item](Archive-Item-Resource)
+- [Delete Item](Delete-Item-Resource)
