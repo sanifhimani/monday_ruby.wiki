@@ -62,7 +62,7 @@ puts response.body
 
 ## Retrieving Nested Fields
 
-> Some fields have nested attributes, and you need to specify the attributes to retrieve that field; else, the API will respond with an error. For example, the field creator is of type User and expects you to pass the attributes from User that you want to retrieve for creator.
+> Some fields have nested attributes, and you need to specify the attributes to retrieve that field; otherwise, the API will respond with an error. For example, the `creator` field is of type `User`, and the API expects you to pass the `User` attributes to correctly retrieve the `creator` field.
 
 ```ruby
 client = Monday::Client.new(token: <AUTH_TOKEN>)
