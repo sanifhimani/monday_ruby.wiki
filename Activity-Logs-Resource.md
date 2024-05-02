@@ -14,7 +14,7 @@ puts response.success?
 puts response.body
 ```
 
-By default, this will return the activity logs' ID, event, and data fields.
+By default, this will return the activity logs' `ID`, `event`, and `data` fields.
 
 The response body from the above query:
 ```json
