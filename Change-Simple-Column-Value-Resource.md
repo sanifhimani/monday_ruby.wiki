@@ -1,4 +1,4 @@
-The `change_simple_column_value` mutation allows you to update the value of a specific item in the given column.
+The `change_simple_column_value` mutation allows you to update the value of a column for a specific item.
 
 ## Basic Usage
 
