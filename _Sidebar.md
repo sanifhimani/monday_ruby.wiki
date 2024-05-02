@@ -8,8 +8,16 @@
 
 ### **API Resources**
 
+#### **Account**
+
 - [Account](Account-Resource)
+
+#### **Activity Logs**
+
 - [Activity Logs](Activity-Logs-Resource)
+
+#### **Board Views**
+
 - [Board Views](Board-Views-Resource)
 
 #### **Boards**
