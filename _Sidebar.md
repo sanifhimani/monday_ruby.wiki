@@ -1,5 +1,5 @@
-- [Home](Home)
-- [Getting Started](Getting-Started)
+[Home](Home)
+[Getting Started](Getting-Started)
 - [Quick Start Guide](Quick-Start)
 - [Configuration](Configuration)
 - [Client Usage](Client)
