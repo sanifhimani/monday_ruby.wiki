@@ -7,3 +7,4 @@
 - [Error Handling](Error-Handling)
 - **API Resources**
   - [Account](Account-Resource)
+  - [Activity Logs](Activity-Logs-Resource)
