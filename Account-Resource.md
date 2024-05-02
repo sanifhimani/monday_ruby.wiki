@@ -51,6 +51,8 @@ puts response.body
 
 ## Retrieving Nested Fields
 
+> Some fields have nested attributes, and you need to specify the attributes to retrieve that field; otherwise, the API will respond with an error. For example, the field `plan` is of type `Plan` and expects you to pass the attributes you want to retrieve for the `plan` field.
+
 ```ruby
 client = Monday::Client.new(token: <AUTH_TOKEN>)
 
@@ -65,7 +67,5 @@ response = client.boards(select: select)
 puts response.success?
 puts response.body
 ```
-
-> Some fields have nested attributes, and you need to specify the attributes to retrieve that field; otherwise, the API will respond with an error. For example, the field `plan` is of type `Plan` and expects you to pass the attributes you want to retrieve for the `plan` field.
 
 You can find the list of all the available fields for the account resource [here](https://developer.monday.com/api-reference/docs/account#fields).
