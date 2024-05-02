@@ -1,11 +1,12 @@
-[Home](Home)
-[Getting Started](Getting-Started)
+- [Home](Home)
+- [Getting Started](Getting-Started)
 - [Quick Start Guide](Quick-Start)
 - [Configuration](Configuration)
 - [Client Usage](Client)
 - [Response](Response)
 - [Error Handling](Error-Handling)
-- #### **API Resources**
+
+#### **API Resources**
   - [Account](Account-Resource)
   - [Activity Logs](Activity-Logs-Resource)
   - [Board Views](Board-Views-Resource)
