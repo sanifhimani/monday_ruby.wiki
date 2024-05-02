@@ -11,3 +11,4 @@
   - [Board Views](Board-Views-Resource)
   - #### **Boards**
     - [Boards](Boards-Resource)
+    - [Create Board](Create-Board-Resource)
