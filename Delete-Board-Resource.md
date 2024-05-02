@@ -16,7 +16,7 @@ puts response.body
 
 This will delete the board with ID `789`.
 
-By default, this will return the board's `ID` field.
+By default, this will return the deleted board's `ID`.
 
 The response body from the above:
 
