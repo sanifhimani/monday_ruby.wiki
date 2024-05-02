@@ -17,3 +17,11 @@
     - [Archive Board](Archive-Board-Resource)
     - [Delete Board](Delete-Board-Resource)
     - [Delete Board Subscribers](Delete-Board-Subscribers-Resource)
+  - #### **Columns**
+    - [Boards](Boards-Resource)
+    - [Create Board](Create-Board-Resource)
+    - [Duplicate Board](Duplicate-Board-Resource)
+    - [Update Board](Update-Board-Resource)
+    - [Archive Board](Archive-Board-Resource)
+    - [Delete Board](Delete-Board-Resource)
+    - [Delete Board Subscribers](Delete-Board-Subscribers-Resource)
