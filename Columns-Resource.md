@@ -88,4 +88,4 @@ puts response.success?
 puts response.body
 ```
 
-You can find the list of all the available fields for boards API [here](https://developer.monday.com/api-reference/docs/columns#fields).
+You can find the list of all the available fields for columns API [here](https://developer.monday.com/api-reference/docs/columns#fields).
