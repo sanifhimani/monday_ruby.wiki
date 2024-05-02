@@ -11,7 +11,7 @@ puts response.success?
 puts response.body
 ```
 
-By default, this will return the board views' ID, name, and type fields.
+By default, this will return the board views' `ID`, `name`, and `type` fields.
 
 The response body from the above:
 
