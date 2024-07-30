@@ -11,10 +11,10 @@ client = Monday::Client.new(token: <AUTH_TOKEN>)
 
 args = {
   board_id: 789,
-  board_attribute: "description",
+  board_attribute: :description,
   new_value: "Updated description"
 }
-response = client.update_board(args: args)
+response = client.board.update(args: args)
 
 puts response.success?
 puts response.body
@@ -44,12 +44,12 @@ client = Monday::Client.new(token: <AUTH_TOKEN>)
 
 args = {
   board_id: 789,
-  board_attribute: "description",
+  board_attribute: :description,
   new_value: "Updated description"
 }
 select = %w[id name description items_count permissions]
 
-response = client.update_board(args: args, select: select)
+response = client.board.update(args: args, select: select)
 
 puts response.success?
 puts response.body
@@ -64,7 +64,7 @@ client = Monday::Client.new(token: <AUTH_TOKEN>)
 
 args = {
   board_id: 789,
-  board_attribute: "description",
+  board_attribute: :description,
   new_value: "Updated description"
 }
 select = [
@@ -75,7 +75,7 @@ select = [
   }
 ]
 
-response = client.update_board(args: args, select: select)
+response = client.board.update(args: args, select: select)
 
 puts response.success?
 puts response.body
