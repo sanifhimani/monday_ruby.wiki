@@ -5,6 +5,7 @@
 - [Client Usage](Client)
 - [Response](Response)
 - [Error Handling](Error-Handling)
+- [Migrating from 0.x to 1.x](Migrating-from-v0.x-to-v1.x)
 
 ### **API Resources**
 
