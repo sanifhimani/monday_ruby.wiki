@@ -8,7 +8,7 @@ This method accepts one required argument - `board_id`.
 client = Monday::Client.new(token: <AUTH_TOKEN>)
 
 board_id = 789
-response = client.delete_board(board_id)
+response = client.board.delete(board_id)
 
 puts response.success?
 puts response.body
@@ -41,7 +41,7 @@ client = Monday::Client.new(token: <AUTH_TOKEN>)
 board_id = 789
 select = %w[id name description items_count permissions]
 
-response = client.delete_board(board_id, select: select)
+response = client.board.delete(board_id, select: select)
 
 puts response.success?
 puts response.body
@@ -63,7 +63,7 @@ select = [
   }
 ]
 
-response = client.delete_board(board_id, select: select)
+response = client.board.delete(board_id, select: select)
 
 puts response.success?
 puts response.body
