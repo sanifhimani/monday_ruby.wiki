@@ -5,7 +5,7 @@ Querying the `boards` API will return the metadata for the board(s).
 ```ruby
 client = Monday::Client.new(token: <AUTH_TOKEN>)
 
-response = client.boards
+response = client.board.query
 
 puts response.success?
 puts response.body
@@ -40,9 +40,9 @@ You can pass these filters using the `args` option.
 client = Monday::Client.new(token: <AUTH_TOKEN>)
 
 args = {
-  board_kind: "private",
+  board_kind: :private,
 }
-response = client.boards(args: args)
+response = client.board.query(args: args)
 
 puts response.success?
 puts response.body
@@ -58,7 +58,7 @@ You can customize the fields to retrieve by passing in the `select` option and l
 client = Monday::Client.new(token: <AUTH_TOKEN>)
 
 select = %w[id name description items_count permissions]
-response = client.boards(select: select)
+response = client.board.query(select: select)
 
 puts response.success?
 puts response.body
@@ -79,7 +79,7 @@ select = [
   }
 ]
 
-response = client.boards(select: select)
+response = client.board.query(select: select)
 
 puts response.success?
 puts response.body
