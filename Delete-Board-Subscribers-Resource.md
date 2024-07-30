@@ -9,7 +9,7 @@ client = Monday::Client.new(token: <AUTH_TOKEN>)
 
 board_id = 789
 user_ids = [123, 456]
-response = client.delete_board_subscribers(board_id, user_ids)
+response = client.board.delete_subscribers(board_id, user_ids)
 
 puts response.success?
 puts response.body
@@ -17,7 +17,7 @@ puts response.body
 
 This will delete the subscribers with IDs `123` and `456` from the board with ID `789`.
 
-By default, this will return the deleted subscriber's `ID` field.
+This will return the deleted subscriber's `ID` field by default.
 
 The response body from the above:
 
@@ -48,7 +48,7 @@ board_id = 789
 user_ids = [123, 456]
 select = %w[id name is_guest is_admin]
 
-response = client.delete_board_subscribers(board_id, user_ids, select: select)
+response = client.board.delete_subscribers(board_id, user_ids, select: select)
 
 puts response.success?
 puts response.body
@@ -71,7 +71,7 @@ select = [
   }
 ]
 
-response = client.delete_board_subscribers(board_id, user_ids, select: select)
+response = client.board.delete_subscribers(board_id, user_ids, select: select)
 
 puts response.success?
 puts response.body
