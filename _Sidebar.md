@@ -42,3 +42,6 @@
 - [Duplicate Item](Duplicate-Item-Resource)
 - [Archive Item](Archive-Item-Resource)
 - [Delete Item](Delete-Item-Resource)
+
+#### *Migration Guide*
+- [Migrating from 0.x to 1.x]()
