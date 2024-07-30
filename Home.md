@@ -20,6 +20,10 @@ Features:
 
 Check the sidebar for detailed pages on specific API resources like boards, columns, etc.
 
+### Migrating from 0.x to 1.x
+
+Version 1.0.0 introduces significant changes to improve maintainability, readability, and scalability. Refer to [this migration guide](Migrating-from-v0.x-to-v1.x) for more details.
+
 ### Contributing
 Contributions are welcome! For guidelines, please see [Contributing](CONTRIBUTING).
 
