@@ -9,7 +9,7 @@ client = Monday::Client.new(token: <AUTH_TOKEN>)
 
 item_id = "0123"
 
-response = client.archive_item(item_id)
+response = client.item.archive(item_id)
 
 puts response.success?
 puts response.body
@@ -42,7 +42,7 @@ client = Monday::Client.new(token: <AUTH_TOKEN>)
 item_id = "0123"
 
 select = %w[id state creator_id]
-response = client.archive_item(item_id, select: select)
+response = client.item.archive(item_id, select: select)
 
 puts response.success?
 puts response.body
@@ -66,7 +66,7 @@ select = [
   }
 ]
 
-response = client.archive_item(item_id, select: select)
+response = client.item.archive(item_id, select: select)
 
 puts response.success?
 puts response.body
