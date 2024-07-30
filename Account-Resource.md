@@ -8,7 +8,7 @@ Querying the `account` API will return the account metadata.
 client = Monday::Client.new(token: <AUTH_TOKEN>)
 
 # Returns <Monday::Response ...>
-response = client.account
+response = client.account.query
 
 puts response.success?
 puts response.body
@@ -43,7 +43,7 @@ client = Monday::Client.new(token: <AUTH_TOKEN>)
 
 select = %w[id name slug logo country_code]
 
-response = client.account(select: select)
+response = client.account.query(select: select)
 
 puts response.success?
 puts response.body
@@ -62,7 +62,7 @@ select = [
   {creator: %w[id name email is_admin]}
 ]
 
-response = client.boards(select: select)
+response = client.account.query(select: select)
 
 puts response.success?
 puts response.body
