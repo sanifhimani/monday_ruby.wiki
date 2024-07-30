@@ -44,4 +44,4 @@
 - [Delete Item](Delete-Item-Resource)
 
 #### *Migration Guide*
-- [Migrating from 0.x to 1.x](Delete-Item-Resource)
+- [Migrating from 0.x to 1.x](Migration-Guide:-)
