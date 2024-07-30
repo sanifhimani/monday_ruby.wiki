@@ -12,10 +12,10 @@ client = Monday::Client.new(token: <AUTH_TOKEN>)
 args = {
   board_id: 123,
   column_id: "status",
-  column_property: "description",
+  column_property: :description,
   value: "Updated status column description"
 }
-response = client.change_column_metadata(args: args)
+response = client.column.change_metadata(args: args)
 
 puts response.success?
 puts response.body
@@ -50,12 +50,12 @@ client = Monday::Client.new(token: <AUTH_TOKEN>)
 args = {
   board_id: 123,
   column_id: "status",
-  column_property: "description",
+  column_property: :description,
   value: "Updated status column description"
 }
 select = %w[id archived width settings_str]
 
-response =  client.change_column_metadata(args: args, select: select)
+response =  client.column.change_metadata(args: args, select: select)
 
 puts response.success?
 puts response.body
