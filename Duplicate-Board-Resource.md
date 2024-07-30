@@ -11,9 +11,9 @@ client = Monday::Client.new(token: <AUTH_TOKEN>)
 
 args = {
   board_id: 456,
-  duplicate_type: "duplicate_board_with_structure"
+  duplicate_type: :duplicate_board_with_structure
 }
-response = client.duplicate_board(args: args)
+response = client.board.duplicate(args: args)
 
 puts response.success?
 puts response.body
@@ -49,11 +49,11 @@ client = Monday::Client.new(token: <AUTH_TOKEN>)
 
 args = {
   board_id: 456,
-  duplicate_type: "duplicate_board_with_structure"
+  duplicate_type: :duplicate_board_with_structure
 }
 select = %w[id name description items_count permissions]
 
-response = client.duplicate_board(args: args, select: select)
+response = client.board.duplicate(args: args, select: select)
 
 puts response.success?
 puts response.body
@@ -68,7 +68,7 @@ client = Monday::Client.new(token: <AUTH_TOKEN>)
 
 args = {
   board_id: 456,
-  duplicate_type: "duplicate_board_with_structure"
+  duplicate_type: :duplicate_board_with_structure
 }
 select = [
   "id",
@@ -78,7 +78,7 @@ select = [
   }
 ]
 
-response = client.duplicate_board(args: args, select: select)
+response = client.board.duplicate(args: args, select: select)
 
 puts response.success?
 puts response.body
