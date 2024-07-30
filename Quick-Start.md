@@ -8,7 +8,7 @@ client = Monday::Client.new(token: <AUTH_TOKEN>)
 select = ["id", {columns: "id"}]
 
 # returns <Monday::Response ...>
-response = client.boards(select: select)
+response = client.board.query(select: select)
 
 puts response.success? # => true or false
 puts response.body
@@ -67,7 +67,7 @@ select = [
 ]
 
 # returns <Monday::Response ...>
-response = client.boards(select: select)
+response = client.board.query(select: select)
 
 puts response.success? # => true or false
 puts response.body
