@@ -5,7 +5,7 @@ Querying the `columns` API will return the metadata for the column(s).
 ```ruby
 client = Monday::Client.new(token: <AUTH_TOKEN>)
 
-response = client.columns
+response = client.column.query
 
 puts response.success?
 puts response.body
@@ -66,7 +66,7 @@ client = Monday::Client.new(token: <AUTH_TOKEN>)
 args = {
   ids: [456],
 }
-response = client.columns(args: args)
+response = client.column.query(args: args)
 
 puts response.success?
 puts response.body
@@ -82,7 +82,7 @@ You can customize the fields to retrieve by passing in the `select` option and l
 client = Monday::Client.new(token: <AUTH_TOKEN>)
 
 select = %w[id archived width settings_str]
-response = client.columns(select: select)
+response = client.column.query(select: select)
 
 puts response.success?
 puts response.body
