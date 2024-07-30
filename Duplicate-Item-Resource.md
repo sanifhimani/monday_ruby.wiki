@@ -10,7 +10,7 @@ client = Monday::Client.new(token: <AUTH_TOKEN>)
 board_id = "123"
 item_id = "7890"
 with_updates = true
-response = client.duplicate_item(board_id, item_id, with_updates)
+response = client.item.duplicate(board_id, item_id, with_updates)
 
 puts response.success?
 puts response.body
@@ -47,7 +47,7 @@ item_id = "7890"
 with_updates = true
 
 select = %w[id state creator_id]
-response = client.duplicate_item(board_id, item_id, with_updates, select: select)
+response = client.item.duplicate(board_id, item_id, with_updates, select: select)
 
 puts response.success?
 puts response.body
@@ -73,7 +73,7 @@ select = [
   }
 ]
 
-response = client.duplicate_item(board_id, item_id, with_updates, select: select)
+response = client.item.duplicate(board_id, item_id, with_updates, select: select)
 
 puts response.success?
 puts response.body
