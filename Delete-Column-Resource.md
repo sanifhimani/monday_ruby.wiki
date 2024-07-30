@@ -9,7 +9,7 @@ client = Monday::Client.new(token: <AUTH_TOKEN>)
 
 board_id = 123
 column_id = "keywords"
-response = client.delete_column(board_id, column_id)
+response = client.column.delete(board_id, column_id)
 
 puts response.success?
 puts response.body
@@ -43,7 +43,7 @@ board_id = 123
 column_id = "keywords"
 select = %w[id type title]
 
-response =  client.delete_column(board_id, column_id, select: select)
+response =  client.column.delete(board_id, column_id, select: select)
 
 puts response.success?
 puts response.body
