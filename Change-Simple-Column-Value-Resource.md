@@ -15,7 +15,7 @@ args = {
   column_id: "status",
   value: "Triage"
 }
-response = client.change_simple_column_value(args: args)
+response = client.column.change_simple_value(args: args)
 
 puts response.success?
 puts response.body
@@ -54,7 +54,7 @@ args = {
 }
 select = %w[id name email]
 
-response =  client.change_simple_column_value(args: args, select: select)
+response =  client.column.change_simple_value(args: args, select: select)
 
 puts response.success?
 puts response.body
