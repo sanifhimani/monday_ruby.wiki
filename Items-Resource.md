@@ -12,7 +12,7 @@ client = Monday::Client.new(token: <AUTH_TOKEN>)
 args = {
   ids: [1234, 5678]
 }
-response = client.items(args: args)
+response = client.item.query(args: args)
 
 puts response.success?
 puts response.body
@@ -54,7 +54,7 @@ args = {
   ids: [1234, 5678]
 }
 select = %w[id state creator_id]
-response = client.items(args: args, select: select)
+response = client.item.query(args: args, select: select)
 
 puts response.success?
 puts response.body
@@ -79,7 +79,7 @@ select = [
   }
 ]
 
-response = client.items(args: args, select: select)
+response = client.item.query(args: args, select: select)
 
 puts response.success?
 puts response.body
