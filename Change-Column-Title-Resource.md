@@ -14,7 +14,7 @@ args = {
   column_id: "status",
   title: "New Work Status"
 }
-response = client.change_column_title(args: args)
+response = client.column.change_title(args: args)
 
 puts response.success?
 puts response.body
@@ -53,7 +53,7 @@ args = {
 }
 select = %w[id archived width settings_str]
 
-response =  client.change_column_title(args: args, select: select)
+response =  client.column.change_title(args: args, select: select)
 
 puts response.success?
 puts response.body
