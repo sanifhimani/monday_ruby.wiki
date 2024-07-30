@@ -44,5 +44,5 @@
 - [Archive Item](Archive-Item-Resource)
 - [Delete Item](Delete-Item-Resource)
 
-#### *Migration Guide*
+#### **Migration Guide**
 - [Migrating from 0.x to 1.x](Migrating-from-v0.x-to-v1.x)
