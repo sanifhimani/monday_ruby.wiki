@@ -5,7 +5,7 @@ Querying the `column_values` API will return the metadata for the column(s).
 ```ruby
 client = Monday::Client.new(token: <AUTH_TOKEN>)
 
-response = client.column_values
+response = client.column.column_values
 
 puts response.success?
 puts response.body
@@ -82,7 +82,7 @@ board_ids = [456]
 item_ids = [1234, 5678]
 select = %w[id description value]
 
-response = client.column_values(board_ids, item_ids, select: select)
+response = client.column.column_values(board_ids, item_ids, select: select)
 
 puts response.success?
 puts response.body
