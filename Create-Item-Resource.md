@@ -18,7 +18,7 @@ args = {
     }
   }
 }
-response = client.create_item(args: args)
+response = client.item.create(args: args)
 
 puts response.success?
 puts response.body
@@ -60,7 +60,7 @@ args = {
   }
 }
 select = %w[id state creator_id]
-response = client.create_item(args: args, select: select)
+response = client.item.create(args: args, select: select)
 
 puts response.success?
 puts response.body
@@ -91,7 +91,7 @@ select = [
   }
 ]
 
-response = client.create_item(args: args, select: select)
+response = client.item.create(args: args, select: select)
 
 puts response.success?
 puts response.body
