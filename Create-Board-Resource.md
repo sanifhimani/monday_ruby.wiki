@@ -11,16 +11,16 @@ client = Monday::Client.new(token: <AUTH_TOKEN>)
 
 args = {
   board_name: "New test board",
-  board_kind: "public",
+  board_kind: :private,
   description: "The description for the board"
 }
-response = client.create_board(args: args)
+response = client.board.create(args: args)
 
 puts response.success?
 puts response.body
 ```
 
-This will create a private board with the name **"New test board"** and description **"The description for the board"** on the account.
+This will create a private board on the account with the name **"New test board"** and a description **"The description for the board"**.
 
 By default, this will return the boards' `ID`, `name`, and `description` fields.
 
@@ -48,12 +48,12 @@ client = Monday::Client.new(token: <AUTH_TOKEN>)
 
 args = {
   board_name: "New test board",
-  board_kind: "public",
+  board_kind: :private,
   description: "The description for the board"
 }
 select = %w[id name description items_count permissions]
 
-response = client.create_board(args: args, select: select)
+response = client.board.create(args: args, select: select)
 
 puts response.success?
 puts response.body
@@ -68,7 +68,7 @@ client = Monday::Client.new(token: <AUTH_TOKEN>)
 
 args = {
   board_name: "New test board",
-  board_kind: "public",
+  board_kind: :private,
   description: "The description for the board"
 }
 select = [
@@ -79,7 +79,7 @@ select = [
   }
 ]
 
-response = client.create_board(args: args, select: select)
+response = client.board.create(args: args, select: select)
 
 puts response.success?
 puts response.body
