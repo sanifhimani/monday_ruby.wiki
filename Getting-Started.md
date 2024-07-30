@@ -21,7 +21,7 @@ client = Monday::Client.new(token: <AUTH_TOKEN>)
 Let’s make your first API call to retrieve your account:
 
 ```rb
-response = client.account
+response = client.account.query
 
 puts response.body
 ```
