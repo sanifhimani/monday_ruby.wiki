@@ -8,7 +8,7 @@ Querying the `activity_logs` API will return a collection of activity logs from 
 client = Monday::Client.new(token: <AUTH_TOKEN>)
 
 board_ids = [123, 456]
-response = client.activity_logs(board_ids)
+response = client.activity_log.query(board_ids)
 
 puts response.success?
 puts response.body
@@ -60,7 +60,7 @@ args = {
   from: "2023-01-01T00:00:00Z",
   to: "2023-06-01T00:00:00Z"
 }
-response = client.activity_logs(board_ids, args: args)
+response = client.activity_log.query(board_ids, args: args)
 
 puts response.success?
 puts response.body
@@ -78,7 +78,7 @@ client = Monday::Client.new(token: <AUTH_TOKEN>)
 board_ids = [123, 456]
 
 select = %w[id event data entity user_id]
-response = client.activity_logs(board_ids, select: select)
+response = client.activity_log.query(board_ids, select: select)
 
 puts response.success?
 puts response.body
