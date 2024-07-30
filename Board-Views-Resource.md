@@ -5,7 +5,7 @@ Querying the `board_views` API will return a collection of board views from a sp
 ```ruby
 client = Monday::Client.new(token: <AUTH_TOKEN>)
 
-response = client.board_views
+response = client.board_view.query
 
 puts response.success?
 puts response.body
@@ -56,7 +56,7 @@ client = Monday::Client.new(token: <AUTH_TOKEN>)
 args = {
   ids: [123, 456]
 }
-response = client.board_views(args: args)
+response = client.board_view.query(args: args)
 
 puts response.success?
 puts response.body
@@ -72,7 +72,7 @@ You can customize the fields to retrieve by passing in the `select` option and l
 client = Monday::Client.new(token: <AUTH_TOKEN>)
 
 select = %w[id name settings_str type]
-response = client.board_views(select: select)
+response = client.board_view.query(select: select)
 
 puts response.success?
 puts response.body
