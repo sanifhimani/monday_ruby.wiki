@@ -13,9 +13,9 @@ args = {
   board_id: 123,
   title: "Work Status",
   description: "This is the work status column",
-  column_type: status
+  column_type: :status
 }
-response = client.create_column(args: args)
+response = client.column.create(args: args)
 
 puts response.success?
 puts response.body
@@ -51,11 +51,11 @@ args = {
   board_id: 123,
   title: "Work Status",
   description: "This is the work status column",
-  column_type: status
+  column_type: :status
 }
 select = %w[id archived width settings_str]
 
-response =  client.create_column(args: args, select: select)
+response =  client.column.create(args: args, select: select)
 
 puts response.success?
 puts response.body
